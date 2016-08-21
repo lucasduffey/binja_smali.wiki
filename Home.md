@@ -3,4 +3,5 @@ other tools
 * dexdump - crashing on dex file..
 * dex2jar - not relevant ATM
 
-how can you go from dex to smali?
+dex => smali
+* smali (https://github.com/JesusFreke/smali)
