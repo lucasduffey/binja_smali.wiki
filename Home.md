@@ -4,4 +4,4 @@ other tools
 * dex2jar - not relevant ATM
 
 dex => smali
-* smali (https://github.com/JesusFreke/smali)
+* baksmali (https://github.com/JesusFreke/smali), it's @ ~/baksmali
