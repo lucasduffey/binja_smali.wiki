@@ -5,3 +5,7 @@ other tools
 
 dex => smali
 * baksmali (https://github.com/JesusFreke/smali), it's @ ~/baksmali
+
+
+background
+* probably switching primarily to looking at map_list, since it seems to be the easiest way to get all the data
