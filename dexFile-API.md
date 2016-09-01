@@ -8,4 +8,5 @@
 
 **parse_instruction:** porting to my code. currently takes the entire code block
 
-**func_point:** TODO
+**dex_decode:** TODO
+**func_point:** list of functions
