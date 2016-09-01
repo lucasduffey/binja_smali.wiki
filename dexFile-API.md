@@ -5,3 +5,5 @@ get_string_by_id: should apply
 get_proto_fullname: example return "java.lang.String libcore.io.ErrnoException::getMessage()"
 
 get_binja_proto_fullname: 
+
+parse_instruction: porting to my code
