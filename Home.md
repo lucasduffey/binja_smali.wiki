@@ -1,5 +1,5 @@
 # other tools
-* jadx
+* jadx - best by far
 * dexdump - crashing on dex file..
 * dex2jar - not relevant ATM
 
