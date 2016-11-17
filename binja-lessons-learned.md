@@ -3,7 +3,8 @@ TODO: start documenting
 pull from my blog post
 
 # global SessionData
-* save string table here - can't access bv.session_data from within "class ArchitectureName(Architecture):" AFAIK
+* save string table here
+``` can't access bv.session_data from within "class ArchitectureName(Architecture):" AFAIK```
 * currently doesn't persist AFAIK
 
 accessibility
