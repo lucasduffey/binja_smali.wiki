@@ -8,10 +8,9 @@ pull from my blog post
 
 accessibility
 ```
-# setting - TODO
+# setting
 BinaryView.set_default_session_data("variable_name", "value")
 
-# accessing - TODO
-@property
-session_data(self):
+# accessing
+bv.session_data.variable_name
 ```
