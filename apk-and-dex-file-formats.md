@@ -5,6 +5,7 @@ TODO
 
 # APK file format
 * see types/zip.h
+* https://en.wikipedia.org/wiki/Android_application_package 
 * https://en.wikipedia.org/wiki/Zip_(file_format)
 * ZIP (https://github.com/corkami/pics/blob/master/binary/ZIP.png)
 * 010 editor template: https://www.sweetscape.com/010editor/repository/files/ZIP.bt (ZIPFILERECORD is first struct)
