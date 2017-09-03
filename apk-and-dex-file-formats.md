@@ -6,6 +6,7 @@ TODO
 # APK file format
 * aka ZIP (https://github.com/corkami/pics/blob/master/binary/ZIP.png)
 * TODO: need headers listed here 
+  * ./external/zlib/src/contrib/minizip/unzip.h - might be relevant for android
 
 # APK Signature Scheme v2
 * https://source.android.com/security/apksigning/v2.html
