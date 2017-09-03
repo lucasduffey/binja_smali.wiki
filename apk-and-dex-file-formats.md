@@ -5,6 +5,7 @@ TODO
 
 # APK file format
 * aka ZIP (https://github.com/corkami/pics/blob/master/binary/ZIP.png)
+* TODO: find the 010 editor template
 * TODO: need headers listed here 
   * ./external/zlib/src/contrib/minizip/unzip.h - might be relevant for android
 
