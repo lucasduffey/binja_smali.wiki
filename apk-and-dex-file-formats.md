@@ -4,7 +4,7 @@ TODO
 * need headers listed here
 
 # APK file format
-* aka ZIP
+* aka ZIP (https://github.com/corkami/pics/blob/master/binary/ZIP.png)
 * TODO: need headers listed here 
 
 # APK Signature Scheme v2
@@ -13,5 +13,6 @@ TODO
 * enhanced security and extensibility of this new signing format (need details)
 * new tool called "apksigner"
 
-# new dex format
+# Dex
+* https://github.com/corkami/pics/blob/master/binary/DalvikEXecutable.pdf
 * TODO: find it
