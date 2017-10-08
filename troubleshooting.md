@@ -2,5 +2,6 @@
 * need python-magic from apt, not from pip (for androguard)
 
 ```
+ulimit -c unlimited # enable core dump
 ~/binaryninja/binaryninja --debug --stderr-log
 ```
