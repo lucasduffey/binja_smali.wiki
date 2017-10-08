@@ -1,3 +1,6 @@
+# apk to test
+* https://github.com/latenssi/csawctf13/blob/master/herpderperp/herpderper.apk
+
 # ubuntu 16 LTS
 * need python-magic from apt, not from pip (for androguard)
 
