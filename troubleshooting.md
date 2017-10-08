@@ -4,4 +4,7 @@
 ```
 ulimit -c unlimited # enable core dump
 ~/binaryninja/binaryninja --debug --stderr-log
+
+# if you have core dump
+gdb ~/binaryninja/binaryninja core
 ```
